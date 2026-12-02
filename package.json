@@ -1,0 +1,1 @@
+{"description":"Token Launch Radar — make.fun bounty token-radar-01. Node 22, standard library only; run with `node main.ts`.","license":"MIT","main":"main.ts","name":"token-launch-radar","private":true,"scripts":{"build":"node main.ts","fetch-data":"node scripts/fetch-data.mjs"},"type":"module","version":"1.0.0"}
